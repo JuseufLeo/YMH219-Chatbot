@@ -1,0 +1,20 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+
+# Bulut API'ye geçilirse anahtar dosyaları repoya yüklenmesin
+appsettings.local.json
+*.secret.json
+.env
+
+# Uygulamanın kaydettiği sohbet dosyaları
+sohbet_*.json
